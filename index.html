@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portafolio · Orquestador de proyectos</title>
+  <meta name="description" content="Todos mis repositorios en un solo lugar: demos, tecnologías y estado de cada proyecto." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛰️</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="hero">
+    <div class="hero__id">
+      <img class="hero__avatar" id="avatar" alt="" width="72" height="72" />
+      <div>
+        <p class="eyebrow">Orquestador de proyectos</p>
+        <h1 id="hero-name">Portafolio</h1>
+        <p class="hero__headline" id="headline"></p>
+      </div>
+    </div>
+    <dl class="stats" id="stats"></dl>
+    <div class="langbar" id="langbar" aria-label="Lenguajes más usados"></div>
+    <ul class="langlegend" id="langlegend"></ul>
+  </header>
+
+  <main>
+    <section class="featured" aria-labelledby="featured-title">
+      <div class="section-head">
+        <h2 id="featured-title">Destacados</h2>
+        <span class="hint">Los proyectos que mejor me representan</span>
+      </div>
+      <div class="featured__track" id="featured"></div>
+    </section>
+
+    <section class="explorer" aria-labelledby="explorer-title">
+      <div class="section-head">
+        <h2 id="explorer-title">Todos los proyectos</h2>
+        <span class="hint" id="result-count"></span>
+      </div>
+
+      <div class="toolbar">
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="q" type="search" placeholder="Buscar por nombre, tecnología o descripción…" autocomplete="off" />
+          <kbd>/</kbd>
+        </label>
+        <div class="toolbar__row">
+          <select id="lang" aria-label="Filtrar por lenguaje"><option value="">Todos los lenguajes</option></select>
+          <select id="sort" aria-label="Ordenar">
+            <option value="recent">Más recientes</option>
+            <option value="name">Nombre (A‑Z)</option>
+            <option value="commits">Más commits</option>
+            <option value="created">Más antiguos</option>
+          </select>
+          <label class="toggle"><input type="checkbox" id="live" /> <span>Solo con demo</span></label>
+          <div class="views" role="tablist" aria-label="Vista">
+            <button role="tab" data-view="grid" aria-selected="true" title="Cuadrícula">▦</button>
+            <button role="tab" data-view="eco" aria-selected="false" title="Por ecosistema">◎</button>
+            <button role="tab" data-view="timeline" aria-selected="false" title="Línea de tiempo">≡</button>
+          </div>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="Categorías"></div>
+      </div>
+
+      <div id="results"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span id="synced"></span>
+    <span>Datos en <code>data/projects.json</code> · actualiza con <code>npm run sync</code></span>
+  </footer>
+
+  <dialog id="detail" class="detail" aria-labelledby="detail-title">
+    <div class="detail__inner" id="detail-body"></div>
+  </dialog>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

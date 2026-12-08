@@ -1,0 +1,12 @@
+{
+  "name": "portafolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Orquestador de proyectos: todos mis repositorios en un solo lugar.",
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "start": "npx --yes serve -l 4173 ."
+  },
+  "engines": { "node": ">=18" }
+}

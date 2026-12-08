@@ -1,0 +1,1397 @@
+{
+  "owner": "alejandrogomezmesa1",
+  "profile": {
+    "name": "",
+    "handle": "alejandrogomezmesa1",
+    "headline": "Desarrollador full‑stack · Web, móvil e IA",
+    "avatar": "https://avatars.githubusercontent.com/u/190140329?v=4"
+  },
+  "categories": [
+    {
+      "id": "alta-densidad",
+      "name": "Alta Densidad",
+      "emoji": "🌸",
+      "color": "#c084fc",
+      "description": "Ecosistema de la marca de perfumería: tienda, datos, IA y enlaces."
+    },
+    {
+      "id": "jacksoft",
+      "name": "JackSoft",
+      "emoji": "🍔",
+      "color": "#fb923c",
+      "description": "Sistema de pedidos de La Coca de Jacks: web, móvil, WhatsApp y documentación."
+    },
+    {
+      "id": "apis",
+      "name": "APIs & Backend",
+      "emoji": "🛠️",
+      "color": "#38bdf8",
+      "description": "Servicios REST, sockets y backends."
+    },
+    {
+      "id": "web",
+      "name": "Web & Frontend",
+      "emoji": "🎨",
+      "color": "#f472b6",
+      "description": "Sitios, landing pages y prácticas de React."
+    },
+    {
+      "id": "movil",
+      "name": "Móvil & Dart",
+      "emoji": "📱",
+      "color": "#4ade80",
+      "description": "Apps Flutter y proyectos de consola en Dart."
+    },
+    {
+      "id": "academico",
+      "name": "SENA & Académico",
+      "emoji": "🎓",
+      "color": "#facc15",
+      "description": "Trabajos, talleres y actividades de formación."
+    },
+    {
+      "id": "otros",
+      "name": "Otros",
+      "emoji": "🧩",
+      "color": "#94a3b8",
+      "description": "Experimentos y repositorios en construcción."
+    }
+  ],
+  "projects": [
+    {
+      "name": "AltaDensidadPAGE",
+      "title": "Alta Densidad — Tienda",
+      "description": "Tienda en línea de perfumería de alta gama. SPA en React 19 + Vite con backend Node.js/Express y MySQL 8.",
+      "category": "alta-densidad",
+      "tags": [
+        "React",
+        "Express",
+        "MySQL",
+        "Full‑stack"
+      ],
+      "featured": true,
+      "hidden": false,
+      "order": 1,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/AltaDensidadPAGE",
+        "private": true,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "https://alta-densidad-page.vercel.app",
+        "stars": 0,
+        "forks": 0,
+        "commits": 355,
+        "topics": [],
+        "primaryLanguage": "JavaScript",
+        "languages": [
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "percent": 83.1
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "percent": 14
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "percent": 1.9
+          },
+          {
+            "name": "TSQL",
+            "color": "#e38c00",
+            "percent": 0.5
+          },
+          {
+            "name": "Python",
+            "color": "#3572A5",
+            "percent": 0.4
+          },
+          {
+            "name": "Shell",
+            "color": "#89e051",
+            "percent": 0.2
+          }
+        ],
+        "createdAt": "2025-04-26T04:20:51Z",
+        "updatedAt": "2026-11-22T05:48:06Z",
+        "pushedAt": "2026-12-08T04:28:38Z"
+      }
+    },
+    {
+      "name": "model",
+      "title": "Asistente de Alta Perfumería (IA)",
+      "description": "Asistente de inteligencia artificial especializado en alta perfumería, química de fragancias y formulación artesanal.",
+      "category": "alta-densidad",
+      "tags": [
+        "IA",
+        "Python",
+        "Docker"
+      ],
+      "featured": true,
+      "hidden": false,
+      "order": 2,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/model",
+        "private": true,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 10,
+        "topics": [],
+        "primaryLanguage": "Python",
+        "languages": [
+          {
+            "name": "Python",
+            "color": "#3572A5",
+            "percent": 98.9
+          },
+          {
+            "name": "Jinja",
+            "color": "#a52a22",
+            "percent": 0.6
+          },
+          {
+            "name": "PowerShell",
+            "color": "#012456",
+            "percent": 0.4
+          },
+          {
+            "name": "Dockerfile",
+            "color": "#384d54",
+            "percent": 0.1
+          }
+        ],
+        "createdAt": "2026-09-23T05:30:28Z",
+        "updatedAt": "2026-11-22T05:52:13Z",
+        "pushedAt": "2026-12-05T23:46:04Z"
+      }
+    },
+    {
+      "name": "Alta_densidad_data",
+      "title": "Alta Densidad — Data",
+      "description": "Panel de datos de Alta Densidad construido con React + Vite.",
+      "category": "alta-densidad",
+      "tags": [
+        "React",
+        "Vite",
+        "Datos"
+      ],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/Alta_densidad_data",
+        "private": true,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "https://alta-densidad-data.vercel.app",
+        "stars": 1,
+        "forks": 0,
+        "commits": 96,
+        "topics": [],
+        "primaryLanguage": "JavaScript",
+        "languages": [
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "percent": 96.1
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "percent": 3.8
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "percent": 0.1
+          }
+        ],
+        "createdAt": "2026-05-05T05:57:31Z",
+        "updatedAt": "2026-11-22T05:49:02Z",
+        "pushedAt": "2026-12-08T03:48:47Z"
+      }
+    },
+    {
+      "name": "AltadensidadLinkTree",
+      "title": "Alta Densidad — Links",
+      "description": "Página de enlaces de Fragancias de Alta Densidad para la bio de Instagram y TikTok. Sitio estático, sin compilación.",
+      "category": "alta-densidad",
+      "tags": [
+        "HTML",
+        "Estático"
+      ],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/AltadensidadLinkTree",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "https://altadensidad.vercel.app",
+        "stars": 0,
+        "forks": 0,
+        "commits": 6,
+        "topics": [],
+        "primaryLanguage": "HTML",
+        "languages": [
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "percent": 49.9
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "percent": 42.5
+          },
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "percent": 7.6
+          }
+        ],
+        "createdAt": "2026-11-22T05:15:46Z",
+        "updatedAt": "2026-11-22T06:44:56Z",
+        "pushedAt": "2026-11-27T01:02:24Z"
+      }
+    },
+    {
+      "name": "fragances",
+      "title": "Fragances",
+      "description": "Catálogo de fragancias en React + Vite.",
+      "category": "alta-densidad",
+      "tags": [
+        "React",
+        "Vite"
+      ],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/fragances",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 1,
+        "topics": [],
+        "primaryLanguage": "JavaScript",
+        "languages": [
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "percent": 99.4
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "percent": 0.3
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "percent": 0.3
+          }
+        ],
+        "createdAt": "2026-07-06T01:08:33Z",
+        "updatedAt": "2026-07-06T01:09:39Z",
+        "pushedAt": "2026-07-06T01:09:36Z"
+      }
+    },
+    {
+      "name": "FraganciasAPI",
+      "title": "Fragancias API",
+      "description": "API para el catálogo de fragancias.",
+      "category": "alta-densidad",
+      "tags": [
+        "API"
+      ],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/FraganciasAPI",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 0,
+        "topics": [],
+        "primaryLanguage": null,
+        "languages": [],
+        "createdAt": "2026-04-04T00:24:47Z",
+        "updatedAt": "2026-04-04T00:24:47Z",
+        "pushedAt": "2026-04-04T00:24:47Z"
+      }
+    },
+    {
+      "name": "LaCocaDeJacks",
+      "title": "La Coca de Jacks — WhatsApp & Dashboard",
+      "description": "Gestión de pedidos y clientes integrada con la API de WhatsApp (Meta), formularios de aterrizaje y panel administrativo en React.",
+      "category": "jacksoft",
+      "tags": [
+        "React",
+        "WhatsApp API",
+        "Dashboard"
+      ],
+      "featured": true,
+      "hidden": false,
+      "order": 3,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/LaCocaDeJacks",
+        "private": true,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "https://lacocadejacksformulario-alejandrogomezmesa1s-projects.vercel.app",
+        "stars": 1,
+        "forks": 0,
+        "commits": 121,
+        "topics": [],
+        "primaryLanguage": "JavaScript",
+        "languages": [
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "percent": 98.9
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "percent": 1
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "percent": 0.2
+          }
+        ],
+        "createdAt": "2026-04-30T01:05:27Z",
+        "updatedAt": "2026-11-29T04:23:39Z",
+        "pushedAt": "2026-07-15T18:59:10Z"
+      }
+    },
+    {
+      "name": "MobileJackSoft",
+      "title": "JackSoft Mobile",
+      "description": "App móvil de La Coca de Jacks para clientes y domiciliarios, hecha en Flutter.",
+      "category": "jacksoft",
+      "tags": [
+        "Flutter",
+        "Dart",
+        "Móvil"
+      ],
+      "featured": true,
+      "hidden": false,
+      "order": 4,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/MobileJackSoft",
+        "private": true,
+        "fork": false,
+        "archived": false,
+        "description": "App móvil de La Coca de Jacks (Flutter) para clientes y domiciliarios",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 6,
+        "topics": [],
+        "primaryLanguage": "Dart",
+        "languages": [
+          {
+            "name": "Dart",
+            "color": "#00B4AB",
+            "percent": 82.4
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "percent": 17.3
+          },
+          {
+            "name": "Swift",
+            "color": "#F05138",
+            "percent": 0.2
+          },
+          {
+            "name": "Kotlin",
+            "color": "#A97BFF",
+            "percent": 0
+          },
+          {
+            "name": "Objective-C",
+            "color": "#438eff",
+            "percent": 0
+          }
+        ],
+        "createdAt": "2026-11-21T07:43:50Z",
+        "updatedAt": "2026-11-29T04:24:53Z",
+        "pushedAt": "2026-12-03T17:44:17Z"
+      }
+    },
+    {
+      "name": "Documentacion_JackSoft",
+      "title": "JackSoft — Documentación",
+      "description": "Visor interactivo de la especificación funcional, arquitectura y diagramas de casos de uso del sistema JackSoft.",
+      "category": "jacksoft",
+      "tags": [
+        "Docs",
+        "UML",
+        "GitHub Pages"
+      ],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/Documentacion_JackSoft",
+        "private": true,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "https://alejandrogomezmesa1.github.io/Documentacion_JackSoft/",
+        "stars": 0,
+        "forks": 0,
+        "commits": 12,
+        "topics": [],
+        "primaryLanguage": "HTML",
+        "languages": [
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "percent": 93.5
+          },
+          {
+            "name": "Python",
+            "color": "#3572A5",
+            "percent": 6.5
+          }
+        ],
+        "createdAt": "2026-09-15T00:32:35Z",
+        "updatedAt": "2026-11-29T04:24:19Z",
+        "pushedAt": "2026-12-04T05:47:05Z"
+      }
+    },
+    {
+      "name": "analisis",
+      "title": "JackSoft — Análisis",
+      "description": "Documentación de análisis del proyecto JackSoft.",
+      "category": "jacksoft",
+      "tags": [
+        "Análisis",
+        "HTML"
+      ],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/analisis",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 41,
+        "topics": [],
+        "primaryLanguage": "HTML",
+        "languages": [
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "percent": 81.9
+          },
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "percent": 8.6
+          },
+          {
+            "name": "Python",
+            "color": "#3572A5",
+            "percent": 8.2
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "percent": 1.3
+          },
+          {
+            "name": "Shell",
+            "color": "#89e051",
+            "percent": 0
+          }
+        ],
+        "createdAt": "2026-08-27T21:31:25Z",
+        "updatedAt": "2026-08-27T21:45:59Z",
+        "pushedAt": "2026-12-04T07:04:32Z"
+      }
+    },
+    {
+      "name": "licorera",
+      "title": "Licorera",
+      "description": "Proyecto de licorera en construcción.",
+      "category": "otros",
+      "tags": [],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/licorera",
+        "private": true,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 1,
+        "topics": [],
+        "primaryLanguage": null,
+        "languages": [],
+        "createdAt": "2026-11-01T03:36:41Z",
+        "updatedAt": "2026-11-01T03:37:17Z",
+        "pushedAt": "2026-11-01T03:37:13Z"
+      }
+    },
+    {
+      "name": "API-USERS",
+      "title": "API Tienda Online",
+      "description": "API RESTful en Node.js + Express con MongoDB Atlas, backend del taller práctico de tienda online en React.",
+      "category": "apis",
+      "tags": [
+        "Node.js",
+        "Express",
+        "MongoDB"
+      ],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/API-USERS",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 15,
+        "topics": [],
+        "primaryLanguage": "JavaScript",
+        "languages": [
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "percent": 99.4
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "percent": 0.6
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "percent": 0
+          }
+        ],
+        "createdAt": "2026-06-28T23:20:08Z",
+        "updatedAt": "2026-07-05T20:46:38Z",
+        "pushedAt": "2026-07-05T20:46:34Z"
+      }
+    },
+    {
+      "name": "MyFirstAPI",
+      "title": "My First API",
+      "description": "Primera API REST en Node.js.",
+      "category": "apis",
+      "tags": [
+        "Node.js",
+        "API"
+      ],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/MyFirstAPI",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 4,
+        "topics": [],
+        "primaryLanguage": "JavaScript",
+        "languages": [
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "percent": 100
+          }
+        ],
+        "createdAt": "2026-06-18T17:33:17Z",
+        "updatedAt": "2026-06-18T18:08:28Z",
+        "pushedAt": "2026-06-18T18:08:22Z"
+      }
+    },
+    {
+      "name": "Socket",
+      "title": "Socket",
+      "description": "Comunicación en tiempo real con WebSockets.",
+      "category": "apis",
+      "tags": [
+        "WebSockets",
+        "Node.js"
+      ],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/Socket",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 2,
+        "topics": [],
+        "primaryLanguage": "JavaScript",
+        "languages": [
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "percent": 47.8
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "percent": 35
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "percent": 17.2
+          }
+        ],
+        "createdAt": "2026-07-02T02:54:29Z",
+        "updatedAt": "2026-07-02T18:46:50Z",
+        "pushedAt": "2026-07-02T18:46:09Z"
+      }
+    },
+    {
+      "name": "FakeAPIwithCAR",
+      "title": "Fake API with CAR",
+      "description": "API de prueba para practicar consumo de servicios.",
+      "category": "apis",
+      "tags": [
+        "API"
+      ],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/FakeAPIwithCAR",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 1,
+        "topics": [],
+        "primaryLanguage": null,
+        "languages": [],
+        "createdAt": "2025-06-03T23:47:11Z",
+        "updatedAt": "2025-06-04T00:06:58Z",
+        "pushedAt": "2025-06-04T00:06:56Z"
+      }
+    },
+    {
+      "name": "Libreria",
+      "title": "Librería",
+      "description": "Sistema de gestión de biblioteca: libros, autores, categorías, usuarios y préstamos. Backend en C# con Docker.",
+      "category": "apis",
+      "tags": [
+        "C#",
+        ".NET",
+        "Docker"
+      ],
+      "featured": true,
+      "hidden": false,
+      "order": 5,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/Libreria",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 7,
+        "topics": [],
+        "primaryLanguage": "HTML",
+        "languages": [
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "percent": 52.1
+          },
+          {
+            "name": "C#",
+            "color": "#7355dd",
+            "percent": 45.8
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "percent": 1.2
+          },
+          {
+            "name": "Dockerfile",
+            "color": "#384d54",
+            "percent": 0.6
+          },
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "percent": 0.2
+          }
+        ],
+        "createdAt": "2026-09-09T04:48:15Z",
+        "updatedAt": "2026-11-03T18:54:13Z",
+        "pushedAt": "2026-11-03T18:54:08Z"
+      }
+    },
+    {
+      "name": "DigitalSensorial",
+      "title": "Digital Sensorial",
+      "description": "Sitio web publicado de Digital Sensorial.",
+      "category": "web",
+      "tags": [
+        "HTML",
+        "Landing"
+      ],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/DigitalSensorial",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "https://digital-sensorial.vercel.app",
+        "stars": 0,
+        "forks": 0,
+        "commits": 1,
+        "topics": [],
+        "primaryLanguage": "HTML",
+        "languages": [
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "percent": 100
+          }
+        ],
+        "createdAt": "2026-06-15T04:55:41Z",
+        "updatedAt": "2026-06-15T05:00:44Z",
+        "pushedAt": "2026-06-15T04:57:17Z"
+      }
+    },
+    {
+      "name": "TerrAlmaPage",
+      "title": "TerrAlma",
+      "description": "Página de TerrAlma construida con React + Vite.",
+      "category": "web",
+      "tags": [
+        "React",
+        "Vite"
+      ],
+      "featured": true,
+      "hidden": false,
+      "order": 6,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/TerrAlmaPage",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "https://terr-alma-page.vercel.app",
+        "stars": 0,
+        "forks": 0,
+        "commits": 9,
+        "topics": [],
+        "primaryLanguage": "JavaScript",
+        "languages": [
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "percent": 37.9
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "percent": 32.5
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "percent": 29.7
+          }
+        ],
+        "createdAt": "2026-06-05T00:34:09Z",
+        "updatedAt": "2026-06-05T01:56:48Z",
+        "pushedAt": "2026-06-05T01:56:45Z"
+      }
+    },
+    {
+      "name": "eternity",
+      "title": "Eternity",
+      "description": "Proyecto web en React + Vite.",
+      "category": "web",
+      "tags": [
+        "React",
+        "Vite"
+      ],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/eternity",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 1,
+        "topics": [],
+        "primaryLanguage": "JavaScript",
+        "languages": [
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "percent": 65
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "percent": 33.7
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "percent": 1.3
+          }
+        ],
+        "createdAt": "2026-06-11T22:11:16Z",
+        "updatedAt": "2026-06-11T22:12:32Z",
+        "pushedAt": "2026-06-11T22:12:27Z"
+      }
+    },
+    {
+      "name": "Mapa-procesos-",
+      "title": "Mapa de procesos",
+      "description": "Mapa de procesos interactivo en HTML, CSS y JavaScript.",
+      "category": "web",
+      "tags": [
+        "HTML",
+        "JavaScript"
+      ],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/Mapa-procesos-",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 12,
+        "topics": [],
+        "primaryLanguage": "HTML",
+        "languages": [
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "percent": 52.7
+          },
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "percent": 24.9
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "percent": 22.4
+          }
+        ],
+        "createdAt": "2026-06-02T04:35:55Z",
+        "updatedAt": "2026-06-17T04:49:15Z",
+        "pushedAt": "2026-06-17T04:49:12Z"
+      }
+    },
+    {
+      "name": "artefactos",
+      "title": "Artefactos",
+      "description": "Colección de artefactos y prototipos en HTML.",
+      "category": "web",
+      "tags": [
+        "HTML",
+        "Prototipos"
+      ],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/artefactos",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 4,
+        "topics": [],
+        "primaryLanguage": "HTML",
+        "languages": [
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "percent": 100
+          }
+        ],
+        "createdAt": "2026-07-27T20:21:07Z",
+        "updatedAt": "2026-07-27T21:01:04Z",
+        "pushedAt": "2026-07-27T21:00:35Z"
+      }
+    },
+    {
+      "name": "InterfazGrafica",
+      "title": "Interfaz Gráfica",
+      "description": "Interfaz gráfica con JavaScript y Python.",
+      "category": "web",
+      "tags": [
+        "JavaScript",
+        "Python"
+      ],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/InterfazGrafica",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 3,
+        "topics": [],
+        "primaryLanguage": "JavaScript",
+        "languages": [
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "percent": 45
+          },
+          {
+            "name": "Python",
+            "color": "#3572A5",
+            "percent": 36.4
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "percent": 12.8
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "percent": 5.7
+          }
+        ],
+        "createdAt": "2025-05-19T03:16:37Z",
+        "updatedAt": "2025-05-19T03:25:28Z",
+        "pushedAt": "2025-05-19T03:25:25Z"
+      }
+    },
+    {
+      "name": "React-pagina-UStwoGAMES",
+      "title": "ustwo games (React)",
+      "description": "Práctica de maquetación de una página estilo estudio de videojuegos en React.",
+      "category": "web",
+      "tags": [
+        "React",
+        "CSS"
+      ],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/React-pagina-UStwoGAMES",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 2,
+        "topics": [],
+        "primaryLanguage": "CSS",
+        "languages": [
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "percent": 68.5
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "percent": 27.6
+          },
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "percent": 3.9
+          }
+        ],
+        "createdAt": "2025-05-06T16:07:28Z",
+        "updatedAt": "2025-05-06T16:13:17Z",
+        "pushedAt": "2025-05-06T16:13:14Z"
+      }
+    },
+    {
+      "name": "ReactFirstTime",
+      "title": "React First Time",
+      "description": "Primeros pasos con React.",
+      "category": "web",
+      "tags": [
+        "React"
+      ],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/ReactFirstTime",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 1,
+        "topics": [],
+        "primaryLanguage": null,
+        "languages": [],
+        "createdAt": "2025-05-22T03:39:21Z",
+        "updatedAt": "2025-05-22T03:39:25Z",
+        "pushedAt": "2025-05-31T07:00:11Z"
+      }
+    },
+    {
+      "name": "JustpageALEJO",
+      "title": "Just Page Alejo",
+      "description": "Página personal en HTML y CSS.",
+      "category": "web",
+      "tags": [
+        "HTML",
+        "CSS"
+      ],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/JustpageALEJO",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 2,
+        "topics": [],
+        "primaryLanguage": "CSS",
+        "languages": [
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "percent": 51.8
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "percent": 48.2
+          }
+        ],
+        "createdAt": "2025-04-15T04:00:32Z",
+        "updatedAt": "2025-04-15T04:01:53Z",
+        "pushedAt": "2025-04-15T04:01:49Z"
+      }
+    },
+    {
+      "name": "MONDRAIN",
+      "title": "Mondrian",
+      "description": "Composición al estilo Mondrian con HTML y CSS.",
+      "category": "web",
+      "tags": [
+        "CSS"
+      ],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/MONDRAIN",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 1,
+        "topics": [],
+        "primaryLanguage": null,
+        "languages": [],
+        "createdAt": "2025-06-03T02:54:26Z",
+        "updatedAt": "2025-06-03T02:54:29Z",
+        "pushedAt": "2025-06-03T03:03:20Z"
+      }
+    },
+    {
+      "name": "UserMaster",
+      "title": "UserMaster",
+      "description": "Proyecto Flutter de gestión de usuarios (taller).",
+      "category": "movil",
+      "tags": [
+        "Flutter"
+      ],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/UserMaster",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 1,
+        "topics": [],
+        "primaryLanguage": null,
+        "languages": [],
+        "createdAt": "2026-10-30T18:37:35Z",
+        "updatedAt": "2026-10-30T18:43:10Z",
+        "pushedAt": "2026-10-30T18:43:07Z"
+      }
+    },
+    {
+      "name": "Git_Flow_Act2",
+      "title": "Agenda de Contactos CLI",
+      "description": "Agenda telefónica de consola en Dart, hecha para aplicar la metodología Gitflow en equipo.",
+      "category": "movil",
+      "tags": [
+        "Dart",
+        "Gitflow",
+        "CLI"
+      ],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/Git_Flow_Act2",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "Aprendiendo a trabajar git flow.",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 10,
+        "topics": [],
+        "primaryLanguage": "Dart",
+        "languages": [
+          {
+            "name": "Dart",
+            "color": "#00B4AB",
+            "percent": 97.5
+          },
+          {
+            "name": "Shell",
+            "color": "#89e051",
+            "percent": 2.5
+          }
+        ],
+        "createdAt": "2026-10-16T19:11:53Z",
+        "updatedAt": "2026-10-21T04:49:12Z",
+        "pushedAt": "2026-10-21T04:56:39Z"
+      }
+    },
+    {
+      "name": "Gestion_pedidos_SENA",
+      "title": "Gestión de pedidos (Django)",
+      "description": "CRUD en Django para gestionar pedidos según los requerimientos del cliente.",
+      "category": "academico",
+      "tags": [
+        "Django",
+        "Python",
+        "CRUD"
+      ],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/Gestion_pedidos_SENA",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "CRUD en Django que permita gestionar pedidos de manera sencilla y de acuerdo con los requerimientos del cliente",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 6,
+        "topics": [],
+        "primaryLanguage": "Python",
+        "languages": [
+          {
+            "name": "Python",
+            "color": "#3572A5",
+            "percent": 44.3
+          },
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "percent": 40.7
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "percent": 14.9
+          }
+        ],
+        "createdAt": "2026-04-02T19:27:27Z",
+        "updatedAt": "2026-04-10T05:11:50Z",
+        "pushedAt": "2026-04-10T05:11:46Z"
+      }
+    },
+    {
+      "name": "gestion_pedidos",
+      "title": "Gestión de pedidos",
+      "description": "Versión inicial del gestor de pedidos.",
+      "category": "academico",
+      "tags": [],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/gestion_pedidos",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 0,
+        "topics": [],
+        "primaryLanguage": null,
+        "languages": [],
+        "createdAt": "2026-04-09T05:06:57Z",
+        "updatedAt": "2026-04-09T05:06:57Z",
+        "pushedAt": "2026-04-09T05:06:57Z"
+      }
+    },
+    {
+      "name": "VlogComunicacionesSena",
+      "title": "Vlog Comunicaciones SENA",
+      "description": "Vlog web para la competencia de comunicaciones del SENA.",
+      "category": "academico",
+      "tags": [
+        "HTML",
+        "CSS"
+      ],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/VlogComunicacionesSena",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 11,
+        "topics": [],
+        "primaryLanguage": "HTML",
+        "languages": [
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "percent": 79.8
+          },
+          {
+            "name": "CSS",
+            "color": "#663399",
+            "percent": 19.3
+          },
+          {
+            "name": "JavaScript",
+            "color": "#f1e05a",
+            "percent": 0.9
+          }
+        ],
+        "createdAt": "2026-03-29T01:27:45Z",
+        "updatedAt": "2026-04-10T01:12:53Z",
+        "pushedAt": "2026-04-10T01:12:50Z"
+      }
+    },
+    {
+      "name": "trabajo-final-html-bootstrap",
+      "title": "Trabajo final HTML + Bootstrap",
+      "description": "Trabajo final de maquetación con HTML y Bootstrap.",
+      "category": "academico",
+      "tags": [
+        "HTML",
+        "Bootstrap"
+      ],
+      "featured": false,
+      "hidden": false,
+      "github": {
+        "url": "https://github.com/alejandrogomezmesa1/trabajo-final-html-bootstrap",
+        "private": false,
+        "fork": false,
+        "archived": false,
+        "description": "",
+        "homepage": "",
+        "stars": 0,
+        "forks": 0,
+        "commits": 1,
+        "topics": [],
+        "primaryLanguage": "HTML",
+        "languages": [
+          {
+            "name": "HTML",
+            "color": "#e34c26",
+            "percent": 100
+          }
+        ],
+        "createdAt": "2025-12-15T06:44:48Z",
+        "updatedAt": "2025-12-15T06:50:54Z",
+        "pushedAt": "2025-12-15T06:50:51Z"
+      }
+    }
+  ],
+  "syncedAt": "2026-12-08T21:57:36.329Z"
+}
